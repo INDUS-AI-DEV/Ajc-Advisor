@@ -1,0 +1,274 @@
+import { useState } from 'react'
+import { Button } from @componentsuibutton
+import { Input } from @componentsuiinput
+import { Textarea } from @componentsuitextarea
+import { Card, CardContent, CardHeader, CardTitle } from @componentsuicard
+import { Badge } from @componentsuibadge
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from @componentsuiaccordion
+import { Check, ChevronRight, Phone, Whatsapp, Mail, Shield, Building2, Landmark, Gavel, FileText, IndianRupee, Clock, MapPin } from lucide-react
+
+export default function CAVaibhavJainSite() {
+  const [lead, setLead] = useState({ name '', phone '', email '', message '' })
+
+  const services = [
+    { title 'Business Registration', points ['Private Limited Company', 'LLP', 'Sole Proprietorship', 'Partnership Firm', 'International Setup (including USA Incorporation)'] },
+    { title 'GST Compliance', points ['GST Registration', 'GST Returns', 'Departmental Audit Support', 'Reconciliation & Compliance Check', 'Cancellation  Surrender', 'Notice Handling'] },
+    { title 'Income Tax', points ['Return Filing', 'Advance Tax Calculation', 'Refunds', 'Notices & Representations', 'Tax Saving Advisory', 'TDS  TCS'] },
+    { title 'ROC  MCA', points ['Add  Remove Director or Partner', 'Change Address', 'Increase Authorised Capital', 'Company  LLP Changes'] },
+    { title 'Legal Drafting', points ['Business Contracts', 'NDAs', 'Rent  Lease Agreement', 'Sale Deed  Gift Deed', 'HR Policies', 'Payroll Management'] },
+    { title 'Bank Loans', points ['Loan Processing & Approvals', 'Project Reports', 'CMA Data', 'Working Capital Advisory'] },
+    { title 'Accounting & Assurance', points ['Book-keeping as per ICAI norms', 'Balance Sheet & Financials', 'Internal  Statutory  Tax Audits', 'Concurrent  Bank Audits'] },
+    { title 'Certification & Licenses', points ['Trademark Registration & Objection Replies', 'Digital Signature Certificates', 'Udyam  MSME', 'FSSAI (Food License)'] },
+  ]
+
+  const authorities = [
+    { name 'YEIDA', desc 'Industrial & residential plots — application, e-bidding support, document vetting, payment plans, possession & post‑allotment compliances.' },
+    { name 'Greater Noida Authority', desc 'Online applications, tender participation, transfer  mutation, building plan & occupancy compliance.' },
+    { name 'Noida Authority', desc 'E-auctions, industrial plots, group housing & commercial compliances, lease deed & sub‑lease assistance.' },
+    { name 'UPSIDA', desc 'Industrial area allotments, bid support, subsidies & incentives facilitation, end‑to‑end documentation.' },
+  ]
+
+  const faqs = [
+    { q 'Do you handle complete YEIDA  NOIDA  UPSIDA plot applications end‑to‑end', a 'Yes. We prepare eligibility and net worth, create bidder IDs, compile affidavits & undertakings, manage e‑bidding timelines, and support payment, lease deed, and post‑allotment compliances.' },
+    { q 'Can you act as Virtual CFO for SMEs and startups', a 'Absolutely. We handle MIS, cash‑flow, banking relationships, compliances, and board reporting on a retainer.' },
+    { q 'Do you represent before tax authorities', a 'Yes. We draft replies, appear for hearings, and manage assessments under GST and Income Tax as per engagement scope.' },
+    { q 'What industries do you serve', a 'Real estate, manufacturing, services, trading, startups, and export‑import, among others.' },
+  ]
+
+  const highlights = [
+    { icon Shield className=h-5 w-5 , text 'FCA  CAIIB  Registered Valuer (IBBI)' },
+    { icon Building2 className=h-5 w-5 , text '12+ years across Banking, Audit, Valuation' },
+    { icon Clock className=h-5 w-5 , text 'Fast TAT • Transparent Fees • Paperless' },
+  ]
+
+  return (
+    div className=min-h-screen w-full bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-slate-100
+      { Top Bar }
+      div className=w-full border-b border-white10 bg-slate-95060 backdrop-blur supports-[backdrop-filter]bg-slate-95040
+        div className=mx-auto max-w-7xl px-4 py-3 flex items-center justify-between
+          div className=flex items-center gap-2
+            div className=h-2 w-2 rounded-full bg-emerald-400 animate-pulse 
+            p className=text-xs mdtext-sm text-slate-300Same‑day consultation • PAN‑India filingsp
+          div
+          div className=hidden mdflex items-center gap-4 text-sm
+            a className=inline-flex items-center gap-2 hovertext-white href=tel+918826600757Phone className=h-4 w-4 +91 88266 00757a
+            a className=inline-flex items-center gap-2 hovertext-white href=mailtocontact@cavaibhavjain.inMail className=h-4 w-4 contact@cavaibhavjain.ina
+            a className=inline-flex items-center gap-2 hovertext-white href=httpswa.me918826600757 target=_blank rel=noreferrerWhatsapp className=h-4 w-4 WhatsAppa
+          div
+        div
+      div
+
+      { Hero }
+      section className=relative overflow-hidden
+        div className=absolute -top-40 left-12 -translate-x-12 h-[32rem] w-[32rem] rounded-full blur-3xl bg-emerald-50010 
+        div className=mx-auto max-w-7xl px-4 py-14 mdpy-20 grid mdgrid-cols-2 gap-8 items-center
+          div
+            Badge className=bg-emerald-50020 text-emerald-300 hoverbg-emerald-50020CA • Valuation • Project Finance • GST • Income TaxBadge
+            h1 className=mt-4 text-4xl mdtext-5xl font-semibold tracking-tight
+              CA Vaibhav Jain, FCA —
+              span className=block text-emerald-400Banking‑grade finance & compliance for growing businessesspan
+            h1
+            p className=mt-4 text-slate-300 leading-relaxed
+              Founding Partner at A J C & CO. Former Chief Manager at Oriental Bank of Commerce with deep expertise in project finance, valuation, forensic audits, and end‑to‑end regulatory compliance.
+            p
+            div className=mt-6 flex flex-wrap gap-3
+              {highlights.map((h, i) = (
+                div key={i} className=inline-flex items-center gap-2 rounded-full bg-white5 px-3 py-1.5 text-sm text-slate-200 border border-white10
+                  {h.icon}
+                  {h.text}
+                div
+              ))}
+            div
+            div className=mt-8 flex flex-col smflex-row gap-3
+              Button size=lg className=rounded-2xlBook Free ConsultationButton
+              Button size=lg variant=outline className=rounded-2xl border-emerald-400 text-emerald-300
+                a href=#authorityAuthority Deska
+              Button
+            div
+          div
+          Card className=bg-white5 border-white10 shadow-2xl
+            CardHeader
+              CardTitle className=text-xlGet a Callback in 30 minutesCardTitle
+            CardHeader
+            CardContent className=space-y-3
+              Input placeholder=Your Name value={lead.name} onChange={(e)=setLead({...lead, namee.target.value})} 
+              Input placeholder=Phone Number value={lead.phone} onChange={(e)=setLead({...lead, phonee.target.value})} 
+              Input placeholder=Email (optional) value={lead.email} onChange={(e)=setLead({...lead, emaile.target.value})} 
+              Textarea placeholder=Tell us briefly about your requirement value={lead.message} onChange={(e)=setLead({...lead, messagee.target.value})} 
+              Button className=w-full rounded-xlRequest CallbackButton
+              p className=text-xs text-slate-400 text-centerBy submitting, you agree to receive communication on phone, email & WhatsApp.p
+            CardContent
+          Card
+        div
+      section
+
+      { Authority Desk }
+      section id=authority className=mx-auto max-w-7xl px-4 py-12 mdpy-16
+        div className=flex items-center gap-2
+          Landmark className=h-5 w-5 text-emerald-400
+          h2 className=text-2xl mdtext-3xl font-semiboldAuthority Desk — Industrial & Residential Plotsh2
+        div
+        p className=mt-2 text-slate-300Specialised desk for YEIDA, Greater Noida, Noida Authority and UPSIDA — application, e‑bidding, documentation, lease deed, and post‑allotment compliance.p
+        div className=mt-6 grid mdgrid-cols-2 gap-4
+          {authorities.map((a, i) = (
+            Card key={i} className=bg-white5 border-white10
+              CardHeader className=pb-2
+                CardTitle className=flex items-center gap-2 text-lgGavel className=h-5 w-5 text-emerald-400{a.name}CardTitle
+              CardHeader
+              CardContent className=text-slate-300{a.desc}CardContent
+            Card
+          ))}
+        div
+        div className=mt-6 flex flex-wrap gap-2
+          {['Eligibility & Net Worth', 'Bid Calendar & Reminders', 'Affidavits & Undertakings', 'EMD  Payments', 'Lease Deed & Possession', 'Compliance & NOCs'].map((t,i)=(
+            Badge key={i} className=bg-emerald-50015 text-emerald-300 border border-emerald-40020{t}Badge
+          ))}
+        div
+      section
+
+      { Services }
+      section className=mx-auto max-w-7xl px-4 py-12 mdpy-16
+        div className=flex items-center gap-2
+          FileText className=h-5 w-5 text-emerald-400
+          h2 className=text-2xl mdtext-3xl font-semiboldServicesh2
+        div
+        div className=mt-6 grid mdgrid-cols-2 lggrid-cols-3 gap-4
+          {services.map((s, i) = (
+            Card key={i} className=bg-white5 border-white10
+              CardHeader className=pb-2
+                CardTitle className=text-lg{s.title}CardTitle
+              CardHeader
+              CardContent
+                ul className=space-y-2 text-slate-300
+                  {s.points.map((p, j) = (
+                    li key={j} className=flex items-start gap-2Check className=h-4 w-4 mt-1 text-emerald-400{p}li
+                  ))}
+                ul
+              CardContent
+            Card
+          ))}
+        div
+      section
+
+      { Profile }
+      section className=mx-auto max-w-7xl px-4 py-12 mdpy-16 grid lggrid-cols-3 gap-8 items-start
+        div className=lgcol-span-2
+          div className=flex items-center gap-2
+            Building2 className=h-5 w-5 text-emerald-400
+            h2 className=text-2xl mdtext-3xl font-semiboldAbout CA Vaibhav Jainh2
+          div
+          p className=mt-3 text-slate-300 leading-relaxed
+            Vaibhav Jain is a Fellow Chartered Accountant (FCA), CAIIB and Registered Valuer (Securities or Financial Assets) with over twelve years of experience across corporate finance, banking, audit, valuation and advisory. Former Chief Manager at Oriental Bank of Commerce, he has led project finance, stressed asset resolution (IBC  SARFAESI), forensic & transaction audits, and large‑ticket corporate credit. He now leads A J C & CO as a founding partner, offering project finance, valuation, assurance, and GST & Income‑tax advisory.
+          p
+          div className=mt-5 grid smgrid-cols-2 gap-3
+            {['Project Finance & Investment Banking', 'Valuation (IBC, Companies Act, FEMA)', 'Forensic, Statutory & Internal Audits', 'Virtual Banking CFO', 'GST & Income‑tax Advisory', 'Risk Management (BASEL)'].map((t, i) = (
+              div key={i} className=rounded-xl border border-white10 bg-white5 px-4 py-3 text-sm text-slate-200 flex items-center gap-2ChevronRight className=h-4 w-4 text-emerald-400{t}div
+            ))}
+          div
+          div className=mt-6 flex flex-wrap gap-3
+            {['Ambience • Supertech • Unitech', 'Shalimar • KLJ • Essel', 'Ramky • Amtek • PNC', 'Uttam Strips • Rotomac', 'Amity • Hero • GR Infra'].map((g,i)=(
+              Badge key={i} className=bg-white5 text-slate-200 border border-white10{g}Badge
+            ))}
+          div
+        div
+        Card className=bg-white5 border-white10
+          CardHeader
+            CardTitle className=text-lgContactCardTitle
+          CardHeader
+          CardContent className=space-y-3 text-slate-300
+            div className=flex items-center gap-2Phone className=h-4 w-4 text-emerald-400 a href=tel+918826600757 className=hoverunderline+91 88266 00757adiv
+            div className=flex items-center gap-2Whatsapp className=h-4 w-4 text-emerald-400 a href=httpswa.me918826600757 target=_blank rel=noreferrer className=hoverunderlineWhatsApp Chatadiv
+            div className=flex items-center gap-2Mail className=h-4 w-4 text-emerald-400 a href=mailtocontact@cavaibhavjain.in className=hoverunderlinecontact@cavaibhavjain.inadiv
+            div className=flex items-center gap-2MapPin className=h-4 w-4 text-emerald-400 Delhi‑NCR • Indiadiv
+            div className=pt-2 border-t border-white10 text-xs text-slate-400Same‑day appointments available.div
+          CardContent
+        Card
+      section
+
+      { Team (Optional) }
+      section className=mx-auto max-w-7xl px-4 py-12 mdpy-16
+        h2 className=text-2xl mdtext-3xl font-semiboldSenior Teamh2
+        div className=mt-6 grid mdgrid-cols-2 gap-4
+          Card className=bg-white5 border-white10
+            CardHeader className=pb-2CardTitle className=text-lgCA Vaibhav Jain, FCACardTitleCardHeader
+            CardContent className=text-slate-300 text-sm
+              Banking‑grade project finance, valuation (IBBI Registered Valuer), forensic & statutory audits, GST & Income‑tax advisory.
+            CardContent
+          Card
+          Card className=bg-white5 border-white10
+            CardHeader className=pb-2CardTitle className=text-lgCA Chetan Awal, ACACardTitleCardHeader
+            CardContent className=text-slate-300 text-sm
+              GST and Income‑tax advisory, audits (statutory  internal  concurrent), corporate compliance and departmental representations.
+            CardContent
+          Card
+        div
+      section
+
+      { Pricing CTA }
+      section className=mx-auto max-w-7xl px-4 py-12 mdpy-16
+        Card className=bg-gradient-to-r from-emerald-50010 to-cyan-50010 border-white10
+          CardContent className=py-8 px-6 mdpx-10 grid mdgrid-cols-2 gap-6 items-center
+            div
+              h3 className=text-2xl font-semiboldTransparent, fixed‑fee packagesh3
+              p className=mt-2 text-slate-300Get a written scope, deliverables and turnaround time before you pay.p
+              div className=mt-3 flex flex-wrap gap-2
+                {['Company Incorporation', 'GST Registration + 3 Returns', 'ITR + Tax Planning', 'Trademark Filing', 'Virtual CFO Retainer'].map((t,i)=(
+                  Badge key={i} className=bg-white10 text-slate-100 border border-white20{t}Badge
+                ))}
+              div
+            div
+            div className=flex flex-col gap-3
+              div className=flex items-center gap-2 text-slate-200IndianRupee className=h-5 w-5 Value pricing • No surprisesdiv
+              div className=flex items-center gap-2 text-slate-200Clock className=h-5 w-5 Same‑day filings (where eligible)div
+              div className=flex items-center gap-2 text-slate-200Shield className=h-5 w-5 Data privacy & compliance firstdiv
+              div className=mt-2
+                Button size=lg className=rounded-2xlRequest ProposalButton
+              div
+            div
+          CardContent
+        Card
+      section
+
+      { FAQs }
+      section className=mx-auto max-w-7xl px-4 py-12 mdpy-16
+        h2 className=text-2xl mdtext-3xl font-semiboldFAQsh2
+        Accordion type=single collapsible className=mt-4
+          {faqs.map((f, i) = (
+            AccordionItem key={i} value={`item-${i}`}
+              AccordionTrigger className=text-left{f.q}AccordionTrigger
+              AccordionContent className=text-slate-300{f.a}AccordionContent
+            AccordionItem
+          ))}
+        Accordion
+      section
+
+      { Footer }
+      footer className=border-t border-white10
+        div className=mx-auto max-w-7xl px-4 py-10 grid mdgrid-cols-3 gap-8
+          div
+            h4 className=text-lg font-semiboldCA Vaibhav Jainh4
+            p className=mt-2 text-sm text-slate-300Project Finance • Valuation • GST • Income‑tax • ROC • Trademark • Authority Desk (YEIDA  NOIDA  UPSIDA).p
+          div
+          div
+            h4 className=text-lg font-semiboldQuick Linksh4
+            ul className=mt-2 space-y-2 text-slate-300
+              lia className=hoverunderline href=#authorityAuthority Deskali
+              lia className=hoverunderline href=#Servicesali
+              lia className=hoverunderline href=#Pricingali
+              lia className=hoverunderline href=#Contactali
+            ul
+          div
+          div
+            h4 className=text-lg font-semiboldReach Ush4
+            ul className=mt-2 space-y-2 text-slate-300
+              li className=flex items-center gap-2Phone className=h-4 w-4 a href=tel+918826600757 className=hoverunderline+91 88266 00757ali
+              li className=flex items-center gap-2Whatsapp className=h-4 w-4 a href=httpswa.me918826600757 target=_blank rel=noreferrer className=hoverunderlineWhatsAppali
+              li className=flex items-center gap-2Mail className=h-4 w-4 a href=mailtocontact@cavaibhavjain.in className=hoverunderlinecontact@cavaibhavjain.inali
+            ul
+          div
+        div
+        div className=border-t border-white10 py-6 text-center text-xs text-slate-400© {new Date().getFullYear()} A J C & CO • All rights reserved.div
+      footer
+    div
+  )
+}
